@@ -1,0 +1,7 @@
+# Friendly URLs + caching for static deploy
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|svg|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+ErrorDocument 404 /index.html

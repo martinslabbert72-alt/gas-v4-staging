@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" role="img" aria-label="Graphics and Sign Worx logo">
+  <defs>
+    <linearGradient id="chrome-grad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#E8E8E8"/>
+      <stop offset="50%" stop-color="#A8A8A8"/>
+      <stop offset="100%" stop-color="#6A6A6A"/>
+    </linearGradient>
+  </defs>
+  <path fill="#F16E1E" d="M40 6l9.2 18.8 20.8 3-15 14.8 3.6 20.8L40 53.4l-18.6 9.4 3.6-20.8-15-14.8 20.8-3z"/>
+  <text x="86" y="50" font-family="Inter, sans-serif" font-weight="900" font-size="26" fill="#393E42" letter-spacing="-0.5">GRAPHICS &amp; SIGN WORX</text>
+</svg>
